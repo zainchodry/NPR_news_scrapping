@@ -1,0 +1,19 @@
+# Ignore Python bytecode files
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environment directories
+venv/
+.env/
+
+# Ignore output files
+npr_news.csv
+npr_news.xlsx
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE configuration files
+.idea/
+.vscode/
